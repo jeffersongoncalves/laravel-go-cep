@@ -2,6 +2,10 @@
 
 # Laravel Go CEP
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-cep?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-cep/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-cep/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-cep/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-cep?style=flat-square)](LICENSE.md)
+
 Brazilian CEP (postal code) lookup for [Laravel for Go](https://go.laravel.com):
 
 - BrasilAPI → ViaCEP → AwesomeAPI fallback chain: a provider that fails or doesn't know the CEP falls through to the next;
